@@ -124,12 +124,6 @@ export default function MisProductosPage() {
           </Link>
         }
       />
-      <aside className={styles.demo} aria-label="Modo de demostración">
-        <span className={styles.etiquetaDemo}>Vista de prueba</span>
-        <p>
-          Publicaciones de {usuario.nombre} {usuario.apellido}. Los cambios se restablecen al recargar.
-        </p>
-      </aside>
       <div role="status" className={aviso ? styles.aviso : styles.sinAviso}>
         {aviso && (
           <>
@@ -194,7 +188,7 @@ export default function MisProductosPage() {
           descripcion={
             pendiente.imagen
               ? `Vas a quitar la foto ${pendiente.indice + 1} de ${pendiente.producto.nombre}. El producto y las demás fotos se conservarán.`
-              : `Vas a quitar ${pendiente.producto.nombre} y sus fotos del listado. Esta acción no se puede deshacer durante esta prueba.`
+              : `Vas a quitar ${pendiente.producto.nombre} y sus fotos del listado. Esta acción no se puede deshacer.`
           }
           etiquetaConfirmar={pendiente.imagen ? 'Eliminar foto' : 'Eliminar producto'}
           confirmando={eliminando}
